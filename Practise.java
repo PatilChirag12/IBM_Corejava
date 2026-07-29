@@ -1,7 +1,11 @@
 class Practise
 {
 int x;
+private int z; 
 String y; 
+public int getZ(){
+	return z;
+} 
 // Parameterised Constructure
 	Practise(int a, String b)
 	{
@@ -18,6 +22,7 @@ String y;
 		String b = "CP";
 		System.out.println("I m User defined Constructure");
 	}
+	
 	
 	public void getvalues()
 	{
